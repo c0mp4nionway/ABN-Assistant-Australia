@@ -1,0 +1,5 @@
+import ABNAssistLanding from '@/components/ABNAssistLanding';
+
+export default function Page() {
+  return <ABNAssistLanding />;
+}
